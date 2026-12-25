@@ -9,9 +9,9 @@
   "main": "src/main/main.js",
   "scripts": {
     "start": "electron .",
-    "build:win": "electron-builder --win nsis --x64",
-    "build:win-portable": "electron-builder --win portable --x64",
-    "build:all": "electron-builder --win nsis portable --x64"
+    "build:win": "electron-builder --win nsis --x64 --publish never",
+    "build:win-portable": "electron-builder --win portable --x64 --publish never",
+    "build:all": "electron-builder --win nsis portable --x64 --publish never"
   },
   "devDependencies": {
     "electron": "^33.2.1",

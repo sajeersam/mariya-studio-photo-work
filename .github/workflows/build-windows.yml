@@ -38,4 +38,13 @@ jobs:
         if: startsWith(github.ref, 'refs/tags/v')
         uses: softprops/action-gh-release@v2
         with:
+          name: "Mariya Studio Photo Work ${{ github.ref_name }}"
+          body: |
+            ### Mariya Studio Photo Work — Windows Installer (.exe)
+
+            Download **`Mariya Studio Photo Work Setup 1.0.0.exe`** below to install on Windows.
+
+            - Direct **ChatGPT Login** with persistent session (works just like ChatGPT)
+            - Type prompts in the software to share directly to ChatGPT and view live details inside the app
+            - Built-in **Studio Photo Work Tools**, **Copy / Save / Print**, and **English / മലയാളം** interface
           files: dist/*.exe
